@@ -56,7 +56,7 @@ Fixed yielded 49 chunks and 6,455 local tokens. Sections yielded 50 and 5,443. B
 
 On 2026-12-19 both namespaces passed ID, metadata and dimension checks (49 fixed and 50 section records). The embedding cache keys include exact text, provider, model, dimensions and version. Seven document batches and five individual query requests used 11,953 reported tokens ($0.00023906). An offline dry run then found 99 cached document vectors. The indexer rejects unexpected IDs and mismatches and skips compatible records.
 
-Use the [CLI guide](README.md#step-6-commands) and [ranked results](RETRIEVAL_REVIEW.md). Search preserves raw cosine order and checks local passages, filters, source links and warnings. Both strategies returned high-intensity examples for a query requesting restraint. Account for this in later evidence grading and evaluation. The exact-song and language filters held, including an empty intersection. These observations do not establish a winning strategy. Step 7 followed after approval.
+Use the [CLI guide](DEVELOPMENT_LOG.md#step-6-commands) and [ranked results](RETRIEVAL_REVIEW.md). Search preserves raw cosine order and checks local passages, filters, source links and warnings. Both strategies returned high-intensity examples for a query requesting restraint. Account for this in later evidence grading and evaluation. The exact-song and language filters held, including an empty intersection. These observations do not establish a winning strategy. Step 7 followed after approval.
 
 ## Step 7 · traditional RAG
 

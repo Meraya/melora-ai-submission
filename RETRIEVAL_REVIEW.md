@@ -39,7 +39,7 @@ The five questions are exploratory. There are no independently reviewed labels f
 
 ## Recorded searches
 
-The CLI commands are in [README](README.md#step-6-commands). Each pair used top_k=5. Scores below retain the returned ranking. Passages are short verbatim excerpts from the locally verified text, with whitespace collapsed. Rank refers to chunks. The JSONL response remains local in .cache/step6-results.jsonl.
+The CLI commands are in [the development log](DEVELOPMENT_LOG.md#step-6-commands). Each pair used top_k=5. Scores below retain the returned ranking. Passages are short verbatim excerpts from the locally verified text, with whitespace collapsed. Rank refers to chunks. The JSONL response remains local in .cache/step6-results.jsonl.
 
 ### Q1 · Find songs about unspoken affection and tentative romantic interest.
 

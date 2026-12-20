@@ -109,7 +109,7 @@ The [roadmap](PRODUCT_ROADMAP.md) proposes expanding the frozen 15-song baseline
 
 ## 11. Reproduction and demonstration
 
-Use Python 3.12.16 and the [locked environment instructions](README.md#reproduce-the-environment). On a fresh setup, prepare both chunk sets with [the local ingestion guide](README.md#local-ingestion-and-chunking). Package installation and the first tokenizer download require network access. In the prepared repository, run the following commands.
+Use Python 3.12.16 and the [locked environment instructions](DEVELOPMENT_LOG.md#reproduce-the-environment). On a fresh setup, prepare both chunk sets with [the local ingestion guide](DEVELOPMENT_LOG.md#local-ingestion-and-chunking). Package installation and the first tokenizer download require network access. In the prepared repository, run the following commands.
 
 ```sh
 .venv/bin/python -m pytest -q

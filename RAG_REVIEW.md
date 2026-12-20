@@ -42,7 +42,7 @@ The baseline is ready to compare with hybrid retrieval after review. Retain the 
 
 ## Reproduction
 
-Run `source .venv/bin/activate` then `python -m streamlit run app.py` from the repository root. Open [the local app](http://127.0.0.1:8501), choose a mode, adjust filters or advanced settings, and submit once. Inspect Retrieved evidence and Experiment details. Stop with Ctrl+C in the server terminal. See [README](README.md#step-7--run-melora-locally) for offline CLI examples. The authenticated live runner is scripts/check_rag.py with --live. Repeating it spends credits. Original output is retained locally under .cache/step7-results.jsonl. The 150 offline tests include simulated UI submission and rerun checks. Chrome inspection covered the initial Decode screen only.
+Run `source .venv/bin/activate` then `python -m streamlit run app.py` from the repository root. Open [the local app](http://127.0.0.1:8501), choose a mode, adjust filters or advanced settings, and submit once. Inspect Retrieved evidence and Experiment details. Stop with Ctrl+C in the server terminal. See [the development log](DEVELOPMENT_LOG.md#step-7--run-melora-locally) for offline CLI examples. The authenticated live runner is scripts/check_rag.py with --live. Repeating it spends credits. Original output is retained locally under .cache/step7-results.jsonl. The 150 offline tests include simulated UI submission and rerun checks. Chrome inspection covered the initial Decode screen only.
 
 ## Complete generated claims and original retrieval
 

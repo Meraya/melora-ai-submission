@@ -84,7 +84,7 @@ Use the [prepared script](DEMO_SCRIPT.md) for recording. This earlier outline ma
 
 ## 7. Included materials
 
-The [setup guide](README.md) covers the application, locked environment, approved corpus and offline checks. Review the [five charts](assets/evaluation/) alongside the final report. The private experiment records and individual ratings required for chart regeneration are excluded.
+The [setup guide](README.md) covers the application, locked environment, approved corpus and offline checks. The [development log](DEVELOPMENT_LOG.md) preserves the original README, including experiments and detailed reproduction instructions. Review the [five charts](assets/evaluation/) alongside the final report. The private experiment records and individual ratings required for chart regeneration are excluded.
 
 ## 8. Step 12 verification record
 
@@ -115,7 +115,7 @@ The original Step 12 check at `64c256f` had 273 passing tests. The same commands
 
 ## 10. Course submission manifest
 
-These 81 paths comprise the course snapshot. Local environments and generated outputs are excluded.
+These 82 paths comprise the course snapshot. Local environments and generated outputs are excluded.
 
 <details>
 <summary>Files relative to the repository root</summary>
@@ -131,6 +131,7 @@ ASSIGNMENT_REPORT.md
 CHUNK_REVIEW.md
 CORPUS_REVIEW.md
 DEMO_SCRIPT.md
+DEVELOPMENT_LOG.md
 EVALUATION_DATASET_REVIEW.md
 EVALUATION_REVIEW.md
 FINAL_EVALUATION_REPORT.md

@@ -7,7 +7,7 @@ On 2026-12-18 the project owner explicitly accepted SONG-001 through SONG-015 fo
 1. Click the title for Apple Music metadata and listen to the intended version through an authorized service. Check language, spelling, year and credits. Artists are catalog credits, which may include composers. Year refers to the track listing, which may predate the film.
 2. Open the corresponding song ID in the JSON. Compare the intended message with both possible listener readings. Would you share it in the proposed situation? Check the exclusion and the alternative interpretation. Subtle, moderate and high describe editorial impressions of emotional force.
 3. Check each source against its supports list. Add language to that list only for an explicit external attribution. For a listening check alone, record the ID, language, reviewer and date under Human checks below. The validator will still show a missing external reference.
-4. Set review_status to approved only after checking the facts and reading. Keep draft for revisions or mark rejected for an unsuitable record. Preserve the ID and AI origin after approval. Return revised readings to draft. Run the [offline checks](README.md#review-the-corpus) after each language group.
+4. Set review_status to approved only after checking the facts and reading. Keep draft for revisions or mark rejected for an unsuitable record. Preserve the ID and AI origin after approval. Return revised readings to draft. Run the [offline checks](DEVELOPMENT_LOG.md#review-the-corpus) after each language group.
 
 ## Decision table
 

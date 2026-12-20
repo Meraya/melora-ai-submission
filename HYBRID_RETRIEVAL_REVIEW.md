@@ -98,7 +98,7 @@ The five cached query vectors served ten searches with ten hits and zero misses.
 
 ## Verification and reproduction
 
-The clean baseline was main at `5b6b8ce` with 157 tests. The expanded offline suite passed 185 tests in 1.41 seconds after the live comparison. No new dependency, corpus edit or model change was needed. The UI check used Streamlit AppTest with a mocked response. The [CLI examples](README.md#step-8--choose-a-retriever) include filtered searches and dry-run RAG.
+The clean baseline was main at `5b6b8ce` with 157 tests. The expanded offline suite passed 185 tests in 1.41 seconds after the live comparison. No new dependency, corpus edit or model change was needed. The UI check used Streamlit AppTest with a mocked response. The [CLI examples](DEVELOPMENT_LOG.md#step-8--choose-a-retriever) include filtered searches and dry-run RAG.
 
 ```sh
 # Run from the repository root (the folder containing app.py).
