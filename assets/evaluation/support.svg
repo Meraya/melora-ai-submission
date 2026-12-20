@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<rect width="900" height="480" fill="#faf9f6"/>
+<g font-family="Arial,sans-serif" fill="#261d38">
+<text x="32" y="39" text-anchor="start" font-size="26">Released claims and recommendations</text>
+<text x="32" y="69" text-anchor="start" font-size="16">Claims A–D  104 / 100 / 84 / 76   ·   Clear recommendations  20 / 18 / 14 / 12   ·   5 ambiguous excluded</text>
+<path d="M222 106V454" stroke="#d1ccd6"/>
+<text x="222" y="99" text-anchor="middle" font-size="14">0%</text>
+<path d="M340 106V454" stroke="#d1ccd6"/>
+<text x="340" y="99" text-anchor="middle" font-size="14">20%</text>
+<path d="M458 106V454" stroke="#d1ccd6"/>
+<text x="458" y="99" text-anchor="middle" font-size="14">40%</text>
+<path d="M576 106V454" stroke="#d1ccd6"/>
+<text x="576" y="99" text-anchor="middle" font-size="14">60%</text>
+<path d="M694 106V454" stroke="#d1ccd6"/>
+<text x="694" y="99" text-anchor="middle" font-size="14">80%</text>
+<path d="M812 106V454" stroke="#d1ccd6"/>
+<text x="812" y="99" text-anchor="middle" font-size="14">100%</text>
+<text x="40" y="155" text-anchor="start" font-size="24">A</text>
+<text x="211" y="135" text-anchor="end" font-size="15">Faithfulness</text>
+<rect x="222" y="121" width="510.57692307692304" height="17" fill="#685391"/>
+<text x="740.5769230769231" y="135" text-anchor="start" font-size="15">86.54%</text>
+<text x="211" y="160" text-anchor="end" font-size="15">Suitability</text>
+<rect x="222" y="146" width="472.0" height="17" fill="#006966"/>
+<text x="702.0" y="160" text-anchor="start" font-size="15">80.00%</text>
+<text x="40" y="241" text-anchor="start" font-size="24">B</text>
+<text x="211" y="221" text-anchor="end" font-size="15">Faithfulness</text>
+<rect x="222" y="207" width="572.3" height="17" fill="#685391"/>
+<text x="802.3" y="221" text-anchor="start" font-size="15">97.00%</text>
+<text x="211" y="246" text-anchor="end" font-size="15">Suitability</text>
+<rect x="222" y="232" width="524.4444444444445" height="17" fill="#006966"/>
+<text x="754.4444444444445" y="246" text-anchor="start" font-size="15">88.89%</text>
+<text x="40" y="327" text-anchor="start" font-size="24">C</text>
+<text x="211" y="307" text-anchor="end" font-size="15">Faithfulness</text>
+<rect x="222" y="293" width="561.9047619047619" height="17" fill="#685391"/>
+<text x="791.9047619047619" y="307" text-anchor="start" font-size="15">95.24%</text>
+<text x="211" y="332" text-anchor="end" font-size="15">Suitability</text>
+<rect x="222" y="318" width="505.71428571428567" height="17" fill="#006966"/>
+<text x="735.7142857142857" y="332" text-anchor="start" font-size="15">85.71%</text>
+<text x="40" y="413" text-anchor="start" font-size="24">D</text>
+<text x="211" y="393" text-anchor="end" font-size="15">Faithfulness</text>
+<rect x="222" y="379" width="582.2368421052632" height="17" fill="#685391"/>
+<text x="812.2368421052632" y="393" text-anchor="start" font-size="15">98.68%</text>
+<text x="211" y="418" text-anchor="end" font-size="15">Suitability</text>
+<rect x="222" y="404" width="590.0" height="17" fill="#006966"/>
+<text x="820.0" y="418" text-anchor="start" font-size="15">100.00%</text>
+</g></svg>

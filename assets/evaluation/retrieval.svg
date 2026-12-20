@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<rect width="900" height="480" fill="#faf9f6"/>
+<g font-family="Arial,sans-serif" fill="#261d38">
+<text x="32" y="39" text-anchor="start" font-size="26">Retrieval quality at five</text>
+<text x="32" y="69" text-anchor="start" font-size="16">18 answerable questions each · Mean per-question recall</text>
+<path d="M222 106V454" stroke="#d1ccd6"/>
+<text x="222" y="99" text-anchor="middle" font-size="14">0%</text>
+<path d="M340 106V454" stroke="#d1ccd6"/>
+<text x="340" y="99" text-anchor="middle" font-size="14">20%</text>
+<path d="M458 106V454" stroke="#d1ccd6"/>
+<text x="458" y="99" text-anchor="middle" font-size="14">40%</text>
+<path d="M576 106V454" stroke="#d1ccd6"/>
+<text x="576" y="99" text-anchor="middle" font-size="14">60%</text>
+<path d="M694 106V454" stroke="#d1ccd6"/>
+<text x="694" y="99" text-anchor="middle" font-size="14">80%</text>
+<path d="M812 106V454" stroke="#d1ccd6"/>
+<text x="812" y="99" text-anchor="middle" font-size="14">100%</text>
+<text x="40" y="155" text-anchor="start" font-size="24">A</text>
+<text x="211" y="135" text-anchor="end" font-size="15">Evidence hit</text>
+<rect x="222" y="121" width="590.0" height="17" fill="#685391"/>
+<text x="820.0" y="135" text-anchor="start" font-size="15">100.00%</text>
+<text x="211" y="160" text-anchor="end" font-size="15">Chunk recall</text>
+<rect x="222" y="146" width="473.09259259259255" height="17" fill="#006966"/>
+<text x="703.0925925925926" y="160" text-anchor="start" font-size="15">80.19%</text>
+<text x="211" y="185" text-anchor="end" font-size="15">Song recall</text>
+<rect x="222" y="171" width="579.0740740740741" height="17" fill="#9d4a18"/>
+<text x="809.0740740740741" y="185" text-anchor="start" font-size="15">98.15%</text>
+<text x="40" y="241" text-anchor="start" font-size="24">B</text>
+<text x="211" y="221" text-anchor="end" font-size="15">Evidence hit</text>
+<rect x="222" y="207" width="590.0" height="17" fill="#685391"/>
+<text x="820.0" y="221" text-anchor="start" font-size="15">100.00%</text>
+<text x="211" y="246" text-anchor="end" font-size="15">Chunk recall</text>
+<rect x="222" y="232" width="510.78703703703707" height="17" fill="#006966"/>
+<text x="740.7870370370371" y="246" text-anchor="start" font-size="15">86.57%</text>
+<text x="211" y="271" text-anchor="end" font-size="15">Song recall</text>
+<rect x="222" y="257" width="551.7592592592592" height="17" fill="#9d4a18"/>
+<text x="781.7592592592592" y="271" text-anchor="start" font-size="15">93.52%</text>
+<text x="40" y="327" text-anchor="start" font-size="24">C</text>
+<text x="211" y="307" text-anchor="end" font-size="15">Evidence hit</text>
+<rect x="222" y="293" width="590.0" height="17" fill="#685391"/>
+<text x="820.0" y="307" text-anchor="start" font-size="15">100.00%</text>
+<text x="211" y="332" text-anchor="end" font-size="15">Chunk recall</text>
+<rect x="222" y="318" width="491.66666666666663" height="17" fill="#006966"/>
+<text x="721.6666666666666" y="332" text-anchor="start" font-size="15">83.33%</text>
+<text x="211" y="357" text-anchor="end" font-size="15">Song recall</text>
+<rect x="222" y="343" width="551.7592592592592" height="17" fill="#9d4a18"/>
+<text x="781.7592592592592" y="357" text-anchor="start" font-size="15">93.52%</text>
+<text x="40" y="413" text-anchor="start" font-size="24">D</text>
+<text x="211" y="393" text-anchor="end" font-size="15">Evidence hit</text>
+<rect x="222" y="379" width="590.0" height="17" fill="#685391"/>
+<text x="820.0" y="393" text-anchor="start" font-size="15">100.00%</text>
+<text x="211" y="418" text-anchor="end" font-size="15">Chunk recall</text>
+<rect x="222" y="404" width="491.66666666666663" height="17" fill="#006966"/>
+<text x="721.6666666666666" y="418" text-anchor="start" font-size="15">83.33%</text>
+<text x="211" y="443" text-anchor="end" font-size="15">Song recall</text>
+<rect x="222" y="429" width="551.7592592592592" height="17" fill="#9d4a18"/>
+<text x="781.7592592592592" y="443" text-anchor="start" font-size="15">93.52%</text>
+</g></svg>

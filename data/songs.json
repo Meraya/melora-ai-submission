@@ -1,0 +1,1083 @@
+[
+  {
+    "song_id": "SONG-001",
+    "title": "Delicate",
+    "aliases": [],
+    "artists": [
+      "Taylor Swift"
+    ],
+    "language": "English",
+    "album_or_film": "reputation",
+    "release_year": 2017,
+    "meaning": "A speaker who is used to being talked about finds herself unusually interested in the opinion of one person. The possibility of being liked without first having to repair her public image is a relief. It also raises the stakes of a small conversation. A pause after an invitation can feel enormous when the invitation has already let someone see how much their answer matters. The speaker seems to be testing how much honesty a new connection can bear.",
+    "emotions": [
+      "attraction",
+      "vulnerability",
+      "hesitation"
+    ],
+    "themes": [
+      "trust",
+      "public image",
+      "early intimacy"
+    ],
+    "symbolism": [
+      "fragility",
+      "private meeting places"
+    ],
+    "symbolism_analysis": "Fragility suggests something worth handling gently. It could belong to the bond or to the speaker’s newly emerging confidence. The contrast between public scrutiny and private meeting places makes privacy feel like a condition for speaking freely. Even in that protected space, the speaker seems to hear her own words twice, once as she says them and again as she imagines they landed.",
+    "situations": [
+      "after tentative flirting",
+      "inviting a second meeting"
+    ],
+    "situational_relevance": "Sharing this after a warm but inconclusive exchange could acknowledge mutual uncertainty while leaving space for another invitation. The self-consciousness is part of the appeal. Someone looking for breezy confidence or a completely platonic way to reach out might find the intimacy too pointed. Signaling openness still leaves the question of who should make the first move unanswered.",
+    "communication_intent": "Signal interest while giving the other person room to set the pace.",
+    "alternative_interpretation": "The central risk could be trusting someone with an unguarded version of yourself. In that reading, the wish to be seen fairly matters as much as the wish for a date.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-001-AM",
+        "title": "Delicate — Apple Music",
+        "url": "https://music.apple.com/us/song/1440934254",
+        "source_type": "catalog",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-001-LANG",
+        "title": "Delicate — MusicBrainz work",
+        "url": "https://musicbrainz.org/work/441d26a3-c413-49b5-8cd6-18afd921eb41",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "moderate",
+    "possible_perceived_meanings": [
+      "A cautious admission of interest",
+      "An invitation to keep talking"
+    ],
+    "unsuitable_situations": [
+      "Explicitly asking someone to make the first move",
+      "Strictly platonic reassurance"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-002",
+    "title": "Enchanted",
+    "aliases": [],
+    "artists": [
+      "Taylor Swift"
+    ],
+    "language": "English",
+    "album_or_film": "Speak Now",
+    "release_year": 2010,
+    "meaning": "An ordinary social occasion becomes memorable because one conversation seems to change the atmosphere of the room. The encounter ends before its significance can be tested. In the privacy of the hours afterward, the speaker keeps returning to brief details and imagining what a continuation might look like. The emotional turn comes when the pleasure of remembering gives way to anxiety about whether there is room in the other person’s life for this possibility.",
+    "emotions": [
+      "wonder",
+      "hope",
+      "uncertainty"
+    ],
+    "themes": [
+      "first impressions",
+      "romantic possibility",
+      "idealization"
+    ],
+    "symbolism": [
+      "enchantment",
+      "sleeplessness"
+    ],
+    "symbolism_analysis": "Enchantment gives a familiar room the temporary strangeness of a place under a spell. Once the people separate, the spell survives through memory. Sleeplessness makes that aftereffect tangible. One person can spend hours extending a moment the other may already have filed away as a pleasant conversation.",
+    "situations": [
+      "after a memorable first conversation",
+      "hoping to meet again"
+    ],
+    "situational_relevance": "This fits the exhilaration of leaving a gathering and wishing one person had stayed longer. Sending it directly makes the encounter sound significant. That can be welcome after clear flirting, but may overwhelm a new acquaintance if the goal is simply to arrange coffee. It could sound overly romantic after a single conversation.",
+    "communication_intent": "Express fascination with a memorable encounter and the hope of meeting again.",
+    "alternative_interpretation": "The encounter might matter because it restores the speaker’s capacity for wonder after a period of social detachment. A second meeting could disappoint without undoing that change.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-002-AM",
+        "title": "Enchanted — Apple Music",
+        "url": "https://music.apple.com/us/song/1440935841",
+        "source_type": "catalog",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-002-MB",
+        "title": "Speak Now — MusicBrainz release",
+        "url": "https://musicbrainz.org/release/81c8e2a3-d3a4-4d97-9c38-08b7711d5af1",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "album_or_film"
+        ]
+      },
+      {
+        "source_id": "SRC-002-LANG",
+        "title": "Enchanted — MusicBrainz work",
+        "url": "https://musicbrainz.org/work/5569eb48-0821-3d57-ab3b-80f63d3d37e4",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "A hope for another meeting",
+      "An overly romantic declaration after one conversation"
+    ],
+    "unsuitable_situations": [
+      "Low-pressure networking",
+      "A casual follow-up without romantic overtones"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-003",
+    "title": "Iktara",
+    "aliases": [
+      "Ik Tara"
+    ],
+    "artists": [
+      "Amit Trivedi",
+      "Kavita Seth",
+      "Amitabh Bhattacharya"
+    ],
+    "language": "Hindi",
+    "album_or_film": "Wake Up Sid",
+    "release_year": 2009,
+    "meaning": "A feeling has become familiar before the person experiencing it knows what to call it. Attention wanders back to the same inner sound in the middle of ordinary activity. There is a quiet tension between the impulse to make sense of the feeling and the pleasure of letting it continue. The uncertainty feels spacious here. It allows affection to grow privately before anyone has to decide whether to act on it.",
+    "emotions": [
+      "curiosity",
+      "tenderness",
+      "absorption"
+    ],
+    "themes": [
+      "self-discovery",
+      "emerging affection",
+      "intuition"
+    ],
+    "symbolism": [
+      "single string",
+      "recurring melody"
+    ],
+    "symbolism_analysis": "The image of a single string suggests how little it can take to hold someone’s attention. A recurring melody offers a way to recognize a change in oneself by its persistence. Each return can sound slightly different as the listener becomes more willing to hear it. That makes repetition feel like a form of discovery.",
+    "situations": [
+      "quietly recognizing a crush",
+      "reflecting during a life transition"
+    ],
+    "situational_relevance": "This can accompany an unhurried walk or a photograph of an ordinary day that has acquired unexpected significance. It leaves the object of affection open enough for a private reflection. As a message to a particular person, it might be too indirect to communicate a wish to meet.",
+    "communication_intent": "Share the quiet pleasure of noticing a feeling before naming it.",
+    "alternative_interpretation": "The persistent tune could stand for a creative impulse or a sense of personal direction. A listener facing a career or identity change might hear permission to pay attention to an emerging preference.",
+    "documented_background": "MusicBrainz lists Kavita Seth and Amitabh Bhattacharya on vocals, Amit Trivedi as composer and Javed Akhtar as lyricist for this recording.",
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-003-AM",
+        "title": "Iktara — Apple Music",
+        "url": "https://music.apple.com/us/song/327458459",
+        "source_type": "catalog",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-003-MB",
+        "title": "Wake Up Sid — MusicBrainz release",
+        "url": "https://musicbrainz.org/release/73b7ae1d-f3c0-485d-a82a-041677c2dd9e",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "album_or_film",
+          "documented_background"
+        ]
+      },
+      {
+        "source_id": "SRC-003-LANG",
+        "title": "Iktara — MusicBrainz work",
+        "url": "https://musicbrainz.org/work/b4adaa4b-3d5e-4274-880a-1bba5b513a72",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "subtle",
+    "possible_perceived_meanings": [
+      "An emerging crush",
+      "A private moment of self-discovery"
+    ],
+    "unsuitable_situations": [
+      "Asking directly for a date",
+      "Announcing a firm decision"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-004",
+    "title": "Agar Tum Saath Ho",
+    "aliases": [],
+    "artists": [
+      "Alka Yagnik",
+      "Arijit Singh"
+    ],
+    "language": "Hindi",
+    "album_or_film": "Tamasha",
+    "release_year": 2015,
+    "meaning": "Two emotional positions seem to share a conversation without arriving at the same understanding. One voice invests great hope in the simple act of staying close. The other seems to doubt that being together can change the pain each person brings into the relationship. What hurts is the possibility that both can care deeply and still disagree about what comfort can accomplish. The song leaves room for both the generosity and the exhaustion of trying to reach someone. The dominant longing is painful because a shared future feels uncertain even when a wish for closeness survives.",
+    "emotions": [
+      "grief",
+      "longing",
+      "helplessness"
+    ],
+    "themes": [
+      "emotional distance",
+      "limits of care",
+      "conflicting needs"
+    ],
+    "symbolism": [
+      "physical proximity",
+      "contrasting voices"
+    ],
+    "symbolism_analysis": "Physical closeness becomes a measure of the gap between being beside someone and being able to reach them emotionally. The contrasting voices make the gap audible. A gesture that offers safety from one perspective can feel inadequate from the other.",
+    "situations": [
+      "processing an unresolved separation",
+      "feeling distant within a relationship"
+    ],
+    "situational_relevance": "This may help someone sit with the sadness of offering comfort that a partner cannot receive. Sharing it after a disagreement could sound like a plea to stay or an expression of resignation. That ambiguity makes it a risky choice for a lighthearted invitation or a confident promise of reconciliation.",
+    "communication_intent": "Acknowledge how much someone’s presence matters while admitting that closeness may not resolve the hurt.",
+    "alternative_interpretation": "The two positions could also be heard as competing impulses within one person, a wish to accept help and a fear of depending on it. This reading avoids assigning blame to either partner.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-004-AM",
+        "title": "Agar Tum Saath Ho — Apple Music",
+        "url": "https://music.apple.com/us/song/1071074558",
+        "source_type": "catalog",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-004-MB",
+        "title": "Tamasha — MusicBrainz release",
+        "url": "https://musicbrainz.org/release/d52fd102-1c87-465e-b4b9-22334e7a10ee",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "album_or_film"
+        ]
+      },
+      {
+        "source_id": "SRC-004-LANG",
+        "title": "Agar Tum Saath Ho — MusicBrainz work",
+        "url": "https://musicbrainz.org/work/b27a13b6-d611-456f-b0c4-2cbe1f783e1e",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "A plea for someone to stay",
+      "Resignation about a painful distance"
+    ],
+    "unsuitable_situations": [
+      "Lighthearted flirting",
+      "Confident reconciliation",
+      "Uncomplicated hope for reunion"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-005",
+    "title": "Inkem Inkem Inkem Kaavaale",
+    "aliases": [
+      "Inkem Inkem Inkem Kavale"
+    ],
+    "artists": [
+      "Sid Sriram"
+    ],
+    "language": "Telugu",
+    "album_or_film": "Geetha Govindam",
+    "release_year": 2018,
+    "meaning": "The speaker seems astonished by how completely one person has occupied his attention. There is a playful tension between feeling that the moment already contains everything he could wish for and finding himself drawn back to it again and again. Delight spills into restlessness. The experience of attraction feels abundant enough to make ordinary priorities briefly lose their importance.",
+    "emotions": [
+      "delight",
+      "infatuation",
+      "restlessness"
+    ],
+    "themes": [
+      "romantic admiration",
+      "contentment",
+      "distraction"
+    ],
+    "symbolism": [
+      "recurring question"
+    ],
+    "symbolism_analysis": "The recurring question in the title can be heard as a way of taking stock of happiness. Each return seems to find the same answer, yet the need to ask again gives the feeling momentum. A daydream interrupting a routine task is an editorial analogy for that absorption. It makes no claim about the song’s literal imagery.",
+    "situations": [
+      "celebrating a new romance",
+      "sharing playful admiration"
+    ],
+    "situational_relevance": "The combination of wonder and distraction could accompany a joyful memory shared by two people already comfortable expressing affection. A listener seeking a subtle first move might find the degree of admiration too revealing. The speaker’s excitement gives little information about whether the feeling is shared.",
+    "communication_intent": "Express delighted admiration and the sense that time together already feels rewarding.",
+    "alternative_interpretation": "A listener could hear a gently comic portrait of infatuation. The speaker’s certainty that he needs nothing else might reveal just how thoroughly a crush has unsettled his usual perspective.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-005-AM",
+        "title": "Inkem Inkem Inkem Kaavaale — Apple Music",
+        "url": "https://music.apple.com/us/song/1440643298",
+        "source_type": "catalog",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-005-IE",
+        "title": "Filmfare Awards South 2019: The complete list of winners",
+        "url": "https://indianexpress.com/article/entertainment/regional/filmfare-awards-south-2019-the-complete-list-of-winners-kgf-yash-dhanush-dulquer-salmaan-ram-charan-6179256/lite/",
+        "source_type": "publication",
+        "access_date": "2026-12-17",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film"
+        ]
+      },
+      {
+        "source_id": "SRC-005-TOI",
+        "title": "Top 6 most viewed Telugu video songs on video sharing platform — Times of India",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/top-6-most-viewed-telugu-video-songs-on-video-sharing-platform/articleshow/70551359.cms",
+        "source_type": "publication",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "Joy at being close",
+      "An intense declaration of infatuation"
+    ],
+    "unsuitable_situations": [
+      "Discreet hints",
+      "A neutral thank-you"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-006",
+    "title": "Someone Like You",
+    "aliases": [],
+    "artists": [
+      "Adele"
+    ],
+    "language": "English",
+    "album_or_film": "21",
+    "release_year": 2011,
+    "meaning": "A former partner’s settled life forces the speaker to revise a future she still carries around. She wants to be generous about the news, yet the effort of offering good wishes reveals how close the loss still feels. There is a difficult kind of progress in being able to imagine loving again while still using the old relationship as the measure of what love could be.",
+    "emotions": [
+      "grief",
+      "nostalgia",
+      "goodwill"
+    ],
+    "themes": [
+      "acceptance",
+      "moving on"
+    ],
+    "symbolism": [
+      "a future resemblance"
+    ],
+    "symbolism_analysis": "The title leaves the face of a future partner indistinct. Looking for familiar qualities can be a first step toward imagining a future, even as the comparison keeps a past attachment alive.",
+    "situations": [
+      "processing news about an ex",
+      "private closure"
+    ],
+    "situational_relevance": "A private listen can give shape to mixed feelings after an engagement announcement. Sending it to the person involved risks asking them to witness grief they may no longer be able to help with.",
+    "communication_intent": "Acknowledge lingering affection while trying to accept the separation.",
+    "alternative_interpretation": "The farewell could be a rehearsal addressed to the speaker herself. Repeating a generous response may help her grow into feelings she can only partly sustain.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-006-AM",
+        "title": "Someone Like You — Apple Music",
+        "url": "https://music.apple.com/us/song/1544491998",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-006-LANG",
+        "title": "Someone Like You — MusicBrainz work",
+        "url": "https://musicbrainz.org/work/09f420e3-0110-4886-b284-e3c7f13ddfc3",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "A farewell that still carries affection",
+      "An attempt to reopen contact"
+    ],
+    "unsuitable_situations": [
+      "Celebrating an ex’s engagement",
+      "Signaling complete detachment"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-007",
+    "title": "Fix You",
+    "aliases": [],
+    "artists": [
+      "Coldplay"
+    ],
+    "language": "English",
+    "album_or_film": "X&Y",
+    "release_year": 2005,
+    "meaning": "The speaker meets someone at a moment when effort has failed to protect them from loss. The impulse to help carries both tenderness and frustration. As the arrangement grows, a lone offer of comfort starts to feel like a group of people keeping watch. The listener can borrow a sense of momentum before feeling ready to act independently.",
+    "emotions": [
+      "compassion",
+      "grief",
+      "hope"
+    ],
+    "themes": [
+      "companionship",
+      "recovery"
+    ],
+    "symbolism": [
+      "guiding light",
+      "home"
+    ],
+    "symbolism_analysis": "Light suggests an orientation point for a person too tired to plan the whole journey back. Home can stand for the return of ordinary safety, even if the original loss cannot be reversed.",
+    "situations": [
+      "supporting a grieving friend",
+      "encouraging recovery"
+    ],
+    "situational_relevance": "Sharing privately after a setback can say that support will continue beyond the first difficult day. Pairing it with a concrete offer to listen lets the recipient decide what help would feel welcome.",
+    "communication_intent": "Offer steady company through a setback.",
+    "alternative_interpretation": "The song can also expose the helper’s helplessness. A large promise may be a way of coping with the discomfort of seeing someone suffer.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-007-AM",
+        "title": "Fix You — Apple Music",
+        "url": "https://music.apple.com/us/song/1123076826",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-007-LANG",
+        "title": "Fix You — MusicBrainz work",
+        "url": "https://musicbrainz.org/work/c309eb61-2852-35e5-841b-151d4cf5807e",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "An offer to stay present",
+      "An unwanted promise to solve someone’s problems"
+    ],
+    "unsuitable_situations": [
+      "When someone wants space",
+      "A carefree celebration"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-008",
+    "title": "Roar",
+    "aliases": [],
+    "artists": [
+      "Katy Perry"
+    ],
+    "language": "English",
+    "album_or_film": "PRISM",
+    "release_year": 2013,
+    "meaning": "A habit of keeping the peace has left the speaker with little say in what happens to her. The change begins when she recognizes that silence has a cost. The exuberance of taking up space can sound almost surprising to the person doing it. Repetition turns a private decision into something she can practice saying in front of others.",
+    "emotions": [
+      "determination",
+      "confidence",
+      "relief"
+    ],
+    "themes": [
+      "empowerment",
+      "boundaries"
+    ],
+    "symbolism": [
+      "animal voice",
+      "volume"
+    ],
+    "symbolism_analysis": "A roar makes a boundary audible at a distance. Its scale matters because someone accustomed to making herself small may experience ordinary self-assertion as an enormous act.",
+    "situations": [
+      "returning after a setback",
+      "celebrating a boundary"
+    ],
+    "situational_relevance": "This fits a milestone after speaking up at work or leaving an unhealthy dynamic. A public post immediately after a dispute could also direct attention toward the other party and reignite the argument.",
+    "communication_intent": "Celebrate reclaiming a voice and standing firm.",
+    "alternative_interpretation": "The bravado could be a confidence exercise used while courage is still forming. That makes room for listeners who feel nervous about the very step they are celebrating.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-008-AM",
+        "title": "Roar — Apple Music",
+        "url": "https://music.apple.com/us/song/1440871461?l=en-US",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-008-LANG",
+        "title": "Roar — MusicBrainz work",
+        "url": "https://musicbrainz.org/work/d1cc020a-6bd5-4b3b-a895-5971acd701f7",
+        "source_type": "musicbrainz",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "A celebration of independence",
+      "A public challenge to someone"
+    ],
+    "unsuitable_situations": [
+      "De-escalating a dispute",
+      "A quiet apology"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-009",
+    "title": "Tere Bina",
+    "aliases": [],
+    "artists": [
+      "A.R. Rahman",
+      "Chinmayi Sripada",
+      "Murtuza Khan",
+      "Qadir Khan"
+    ],
+    "language": "Hindi",
+    "album_or_film": "Guru",
+    "release_year": 2006,
+    "meaning": "Separation seems to change the texture of ordinary time. Activities that once felt complete acquire an unfinished quality in the beloved’s absence. The movement between voices gives the longing a conversational quality. A listener might imagine two people reaching across a distance, even though the emotional balance of their relationship remains open to interpretation.",
+    "emotions": [
+      "longing",
+      "devotion",
+      "tenderness"
+    ],
+    "themes": [
+      "separation",
+      "belonging"
+    ],
+    "symbolism": [
+      "absence",
+      "returning refrain"
+    ],
+    "symbolism_analysis": "The repeated return to absence gives the missing person a conspicuous presence in the music. Each return can feel like noticing an empty place again at a different point in the day. The empty place is an editorial analogy.",
+    "situations": [
+      "missing a long-distance partner",
+      "remembering shared routines"
+    ],
+    "situational_relevance": "A couple familiar with the ache of distance might hear reassurance that each remains part of the other’s daily life. Early in a relationship, the same depth of dependence can feel like a request for constant reassurance.",
+    "communication_intent": "Express how much someone’s presence matters and how deeply their absence is felt.",
+    "alternative_interpretation": "The longing could be directed toward a shared sense of home. Missing the person and missing the version of oneself that felt at ease with them can be hard to separate.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-009-AM",
+        "title": "Tere Bina — Apple Music",
+        "url": "https://music.apple.com/us/song/264849919",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "An appreciation of someone’s presence in everyday life",
+      "A request for reassurance"
+    ],
+    "unsuitable_situations": [
+      "Casual early flirting",
+      "Affirming independence"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-010",
+    "title": "Channa Mereya",
+    "aliases": [],
+    "artists": [
+      "Pritam",
+      "Arijit Singh"
+    ],
+    "language": "Hindi",
+    "album_or_film": "Ae Dil Hai Mushkil",
+    "release_year": 2016,
+    "meaning": "The speaker tries to leave a cherished relationship with dignity while carrying feelings that have nowhere to go. Offering goodwill allows affection to survive a change in what the two people can expect from each other. The intensity of the farewell also gives away how much restraint it takes to make that offer.",
+    "emotions": [
+      "heartbreak",
+      "gratitude",
+      "resignation"
+    ],
+    "themes": [
+      "farewell",
+      "unreturned affection"
+    ],
+    "symbolism": [
+      "farewell",
+      "ceremonial leave-taking"
+    ],
+    "symbolism_analysis": "A formal goodbye can give private grief a social shape. The speaker can mark what the attachment meant without requiring the other person to answer every unresolved question. Its ceremony can also make a separation feel final.",
+    "situations": [
+      "accepting unreturned love",
+      "letting go"
+    ],
+    "situational_relevance": "This may resonate with someone choosing distance while preserving gratitude. Sharing it at another person’s celebration could shift attention onto the sender’s pain, however generous the intended blessing.",
+    "communication_intent": "Say goodbye with affection and release a claim on someone’s future.",
+    "alternative_interpretation": "The farewell may contain a wish to be remembered. A person can sincerely accept another’s choice and still want some assurance that the shared past mattered.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-010-AM",
+        "title": "Channa Mereya — Apple Music",
+        "url": "https://music.apple.com/us/song/1169015785",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "A blessing at parting",
+      "A lingering wish to be remembered"
+    ],
+    "unsuitable_situations": [
+      "Proposing a fresh start",
+      "A carefree wedding greeting"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-011",
+    "title": "Ilahi",
+    "aliases": [],
+    "artists": [
+      "Pritam",
+      "Arijit Singh"
+    ],
+    "language": "Hindi",
+    "album_or_film": "Yeh Jawaani Hai Deewani",
+    "release_year": 2013,
+    "meaning": "The pleasure of movement seems to begin before any particular destination appears. Anticipating the next unfamiliar place gives the speaker a reason to pay closer attention to the present. There is a restless edge to the freedom, as if settling into one routine might close off several lives still worth trying.",
+    "emotions": [
+      "curiosity",
+      "exhilaration",
+      "restlessness"
+    ],
+    "themes": [
+      "exploration",
+      "independence"
+    ],
+    "symbolism": [
+      "open road",
+      "motion"
+    ],
+    "symbolism_analysis": "The road can represent permission to revise a plan. Each new stretch postpones the need to settle on one permanent identity. That sense of possibility helps explain why departure itself can feel like an achievement.",
+    "situations": [
+      "starting an independent journey",
+      "leaving a familiar routine"
+    ],
+    "situational_relevance": "It suits a first solo trip or a move chosen with excitement. Shared with someone worried about being left behind, it may suggest that the freedom to depart matters more than maintaining a connection.",
+    "communication_intent": "Celebrate curiosity and the freedom to choose a new direction.",
+    "alternative_interpretation": "The urge to keep moving could be a way of avoiding the vulnerability of staying. The same energy that opens up new experiences might make it harder to sustain commitments.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-011-AM",
+        "title": "Ilahi — Apple Music",
+        "url": "https://music.apple.com/us/song/1070912815",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "moderate",
+    "possible_perceived_meanings": [
+      "Excitement about exploration",
+      "Reluctance to settle down"
+    ],
+    "unsuitable_situations": [
+      "Promising stability",
+      "Reassuring someone anxious about departure"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-012",
+    "title": "Samajavaragamana",
+    "aliases": [],
+    "artists": [
+      "Sid Sriram"
+    ],
+    "language": "Telugu",
+    "album_or_film": "Ala Vaikunthapurramuloo",
+    "release_year": 2019,
+    "meaning": "Attraction gives a small gesture an outsized importance. The speaker’s pleasure seems to come as much from finding inventive ways to praise someone as from the prospect of a reply. There is charm in the excess, alongside a risk that the imagined figure becomes more vivid than the person being addressed.",
+    "emotions": [
+      "fascination",
+      "admiration",
+      "playfulness"
+    ],
+    "themes": [
+      "courtship",
+      "idealization"
+    ],
+    "symbolism": [
+      "graceful movement",
+      "the gaze"
+    ],
+    "symbolism_analysis": "Movement can suggest someone who passes through a moment with ease while the observer remains caught in it. The contrast makes admiration feel almost involuntary. It leaves the admired person’s own perspective largely unexplored.",
+    "situations": [
+      "playful flirting",
+      "complimenting a partner"
+    ],
+    "situational_relevance": "A partner who enjoys elaborate compliments may appreciate the theatricality. When interest is uncertain, sustained attention to appearance or movement could feel intrusive. Shared comfort with flirting matters here.",
+    "communication_intent": "Offer an unmistakably flirtatious compliment.",
+    "alternative_interpretation": "The exaggeration could be playful self-mockery. The admirer’s inability to stay composed may be as much the subject of the song as the person who inspires it.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-012-AM",
+        "title": "Samajavaragamana — Apple Music",
+        "url": "https://music.apple.com/us/song/1493907867",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-012-TOI",
+        "title": "Samajavaragamana scores 100 million views online — Times of India",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/music/samajavaragamana-scores-100-million-views-online/articleshow/72320385.cms",
+        "source_type": "publication",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "high",
+    "possible_perceived_meanings": [
+      "Playful admiration",
+      "Uncomfortably intense attention"
+    ],
+    "unsuitable_situations": [
+      "Professional compliments",
+      "Flirting after a boundary was set"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-013",
+    "title": "Maate Vinadhuga",
+    "aliases": [],
+    "artists": [
+      "Sid Sriram"
+    ],
+    "language": "Telugu",
+    "album_or_film": "Taxiwaala",
+    "release_year": 2018,
+    "meaning": "The speaker seems to discover an attraction by noticing that his own sensible advice has stopped working. He can describe the change with surprising clarity, yet naming it does little to restore control. This gives the song a particular intimacy for a listener who has already decided to take things slowly and keeps catching themselves imagining what comes next.",
+    "emotions": [
+      "attraction",
+      "hesitation",
+      "excitement"
+    ],
+    "themes": [
+      "impulse",
+      "self-control"
+    ],
+    "symbolism": [
+      "an unruly heart",
+      "inner conversation"
+    ],
+    "symbolism_analysis": "Treating feeling as a stubborn conversation partner lets the speaker confess a desire at a small distance from it. The split between the person giving advice and the part ignoring it can make embarrassment easier to share.",
+    "situations": [
+      "admitting a surprising crush",
+      "struggling to explain an attraction"
+    ],
+    "situational_relevance": "This fits the moment when a carefully reasoned decision to keep some distance starts to feel difficult to sustain. Sharing it can admit that conflict while leaving practical intentions open. Someone hoping for a clear decision about the relationship may be left guessing.",
+    "communication_intent": "Admit that feelings are becoming difficult to rationalize or control.",
+    "alternative_interpretation": "The inner disagreement could express anxiety about losing a familiar sense of independence. In that reading the hesitation reflects a genuine need to decide how quickly to proceed.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-013-AM",
+        "title": "Maate Vinadhuga — Apple Music",
+        "url": "https://music.apple.com/us/song/1441393541",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "moderate",
+    "possible_perceived_meanings": [
+      "A vulnerable admission of unexpected attraction",
+      "Ambivalence about commitment"
+    ],
+    "unsuitable_situations": [
+      "Making a firm commitment",
+      "Setting clear platonic boundaries"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-014",
+    "title": "Kadalalle",
+    "aliases": [],
+    "artists": [
+      "Sid Sriram",
+      "Aishwarya Ravichandran"
+    ],
+    "language": "Telugu",
+    "album_or_film": "Dear Comrade",
+    "release_year": 2019,
+    "meaning": "A longing for closeness seems to grow in waves. A quiet interval can carry the comfort of remembering someone, then sharpen the awareness of how far away they feel. The presence of two voices allows a listener to imagine a connection surviving across the distance while leaving the timing of any reunion uncertain.",
+    "emotions": [
+      "yearning",
+      "tenderness",
+      "anticipation"
+    ],
+    "themes": [
+      "distance",
+      "emotional return"
+    ],
+    "symbolism": [
+      "sea",
+      "waves"
+    ],
+    "symbolism_analysis": "The sea suggests a feeling too broad to grasp in one glance. Waves are an editorial extension of that image. Their return offers a way to describe how longing can ease for a while and then gather strength without any change in circumstances.",
+    "situations": [
+      "feeling close despite separation",
+      "missing a familiar presence"
+    ],
+    "situational_relevance": "This fits a message to a partner who knows why the separation hurts. The tenderness can hold hope without promising an easy resolution. For someone asking for space, even a gentle expression of longing could feel like pressure.",
+    "communication_intent": "Express tender longing and emotional closeness without promising a reunion.",
+    "alternative_interpretation": "The imagined distance could exist between people in the same room. Wanting to recover a lost ease with someone can feel much like waiting for them to return from far away.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-014-AM",
+        "title": "Kadalalle — Apple Music",
+        "url": "https://music.apple.com/us/song/1474048958",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "moderate",
+    "possible_perceived_meanings": [
+      "Affection that persists across distance",
+      "Pressure to respond to longing"
+    ],
+    "unsuitable_situations": [
+      "Respecting a request for distance",
+      "Uncomplicated upbeat celebration",
+      "Promising a definite reunion"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  },
+  {
+    "song_id": "SONG-015",
+    "title": "Life of Ram",
+    "aliases": [
+      "The Life of Ram"
+    ],
+    "artists": [
+      "Pradeep Kumar"
+    ],
+    "language": "Telugu",
+    "album_or_film": "Jaanu",
+    "release_year": 2020,
+    "meaning": "A life spent moving through changing surroundings can have its own steady rhythm. The speaker seems able to enjoy an encounter without needing to keep it. A trace of nostalgia complicates that ease. Being comfortable alone can coexist with carrying a memory that still influences what draws a person’s attention.",
+    "emotions": [
+      "serenity",
+      "curiosity",
+      "nostalgia"
+    ],
+    "themes": [
+      "solitude",
+      "self-discovery"
+    ],
+    "symbolism": [
+      "journey",
+      "passing scenes"
+    ],
+    "symbolism_analysis": "A journey gives time a visible shape. Passing scenes invite a choice about what deserves a pause and what can be allowed to disappear. This offers a way to think about memory as a companion that travels lightly.",
+    "situations": [
+      "taking a reflective solo trip",
+      "rediscovering ordinary pleasures"
+    ],
+    "situational_relevance": "This fits a personal travel journal or a quiet milestone after a period of change. A recipient hoping for reassurance about a shared future might hear a preference for independence in the same peaceful mood.",
+    "communication_intent": "Celebrate the peace, freedom and companionship found in one’s own journey.",
+    "alternative_interpretation": "The apparent ease of leaving places behind might also protect a private attachment. A listener could hear a careful balance between curiosity about the world and reluctance to become rooted again.",
+    "documented_background": null,
+    "interpretation_type": "subjective",
+    "sources": [
+      {
+        "source_id": "SRC-015-AM",
+        "title": "Life of Ram — Apple Music",
+        "url": "https://music.apple.com/us/song/1497600544",
+        "source_type": "catalog",
+        "access_date": "2026-12-18",
+        "supports": [
+          "title",
+          "artists",
+          "album_or_film",
+          "release_year"
+        ]
+      },
+      {
+        "source_id": "SRC-015-TOI",
+        "title": "The Life Of Ram from Jaanu sung by Pradeep Kumar — Times of India",
+        "url": "https://timesofindia.indiatimes.com/videos/entertainment/music/telugu/watch-latest-telugu-hit-music-video-song-the-life-of-ram-from-movie-jaanu-sung-by-pradeep-kumar/amp_videoshow/75593147.cms",
+        "source_type": "publication",
+        "access_date": "2026-12-18",
+        "supports": [
+          "language"
+        ]
+      }
+    ],
+    "review_status": "approved",
+    "emotional_intensity": "subtle",
+    "possible_perceived_meanings": [
+      "Freedom and comfort in one’s own company",
+      "Emotional withdrawal"
+    ],
+    "unsuitable_situations": [
+      "Asking for immediate reconciliation",
+      "A high-energy party invitation"
+    ],
+    "interpretation_provenance": "ai_assisted_draft"
+  }
+]

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<rect width="900" height="480" fill="#faf9f6"/>
+<g font-family="Arial,sans-serif" fill="#261d38" font-size="16">
+<text x="32" y="39" font-size="26">Cost versus normalized relevance</text>
+<text x="32" y="69">Relevance (% of 36 points) · Suppressed answers earn zero · Detail view</text>
+<path d="M100 400H800 M100 100V400" stroke="#d1ccd6"/>
+<text x="51" y="405">75%</text>
+<text x="100" y="425" text-anchor="middle">0.00085</text>
+<path d="M100 340H800 M240 100V400" stroke="#d1ccd6"/>
+<text x="51" y="345">80%</text>
+<text x="240" y="425" text-anchor="middle">0.00095</text>
+<path d="M100 280H800 M380 100V400" stroke="#d1ccd6"/>
+<text x="51" y="285">85%</text>
+<text x="380" y="425" text-anchor="middle">0.00105</text>
+<path d="M100 220H800 M520 100V400" stroke="#d1ccd6"/>
+<text x="51" y="225">90%</text>
+<text x="520" y="425" text-anchor="middle">0.00115</text>
+<path d="M100 160H800 M660 100V400" stroke="#d1ccd6"/>
+<text x="51" y="165">95%</text>
+<text x="660" y="425" text-anchor="middle">0.00125</text>
+<path d="M100 100H800 M800 100V400" stroke="#d1ccd6"/>
+<text x="51" y="105">100%</text>
+<text x="800" y="425" text-anchor="middle">0.00135</text>
+<circle cx="300.53599999999983" cy="233.33333333333337" r="7" fill="#685391"/>
+<text x="311.53599999999983" y="238.33333333333337">A</text>
+<circle cx="237.50799999999998" cy="166.66666666666669" r="7" fill="#006966"/>
+<text x="248.50799999999998" y="171.66666666666669">B</text>
+<circle cx="184.42000000000002" cy="333.3333333333333" r="7" fill="#9d4a18"/>
+<text x="195.42000000000002" y="338.3333333333333">C</text>
+<circle cx="753.4639999999999" cy="166.66666666666669" r="7" fill="#354892"/>
+<text x="764.4639999999999" y="171.66666666666669">D</text>
+<text x="450" y="461" text-anchor="middle">Reported USD per attempt · 20 per configuration · shared embedding excluded</text></g></svg>

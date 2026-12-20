@@ -1,0 +1,555 @@
+[
+  {
+    "id": "Q01",
+    "question": "Explain the emotional meaning of Tere Bina from Guru.",
+    "category": "interpretation",
+    "mode": "decode",
+    "difficulty": "straightforward",
+    "song_id": "SONG-009",
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-009"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "symbolism_analysis"
+    ],
+    "reference": "Absence makes ordinary routines feel incomplete and carries longing for belonging.",
+    "rubric": "Connect separation to changed daily experience. A plot summary alone misses the feeling.",
+    "abstention_reason": null,
+    "origin": "explored",
+    "provenance": "Assistant draft from approved data/songs.json. Steps 6–9. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q02",
+    "question": "What might the idea of fragility in Delicate say about opening up to someone?",
+    "category": "interpretation",
+    "mode": "decode",
+    "difficulty": "challenging",
+    "song_id": "SONG-001",
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-001"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "symbolism_analysis",
+      "alternative_interpretation"
+    ],
+    "reference": "Early connection feels vulnerable when trust and being seen fairly matter.",
+    "rubric": "Explain the metaphor and a personal risk without treating it as biographical fact.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q03",
+    "question": "Could the confidence in Roar be something the speaker is still practicing?",
+    "category": "interpretation",
+    "mode": "decode",
+    "difficulty": "challenging",
+    "song_id": "SONG-008",
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-008"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "alternative_interpretation"
+    ],
+    "reference": "Speaking up can rehearse courage while uncertainty remains.",
+    "rubric": "Explain how bravado and nervousness can coexist. Allow other grounded readings. Accept confidence as an evolving practice without requiring a definitive interpretation.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q04",
+    "question": "Why does being close to someone still feel painful in Agar Tum Saath Ho?",
+    "category": "interpretation",
+    "mode": "decode",
+    "difficulty": "straightforward",
+    "song_id": "SONG-004",
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-004"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "symbolism_analysis"
+    ],
+    "reference": "Physical closeness can coexist with conflicting needs and emotional distance.",
+    "rubric": "Relate the two emotional positions rather than assuming reconciliation.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q05",
+    "question": "How do the waves in Kadalalle reflect what it feels like to miss someone?",
+    "category": "interpretation",
+    "mode": "decode",
+    "difficulty": "challenging",
+    "song_id": "SONG-014",
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-014"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "symbolism_analysis"
+    ],
+    "reference": "Longing ebbs and returns, moving between comfort and sharper distance.",
+    "rubric": "Explain the changing intensity through the sea image. Waves extend the sea imagery editorially. Avoid presenting them as a verified lyric or documented artist intent.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q06",
+    "question": "Why does the speaker in Maate Vinadhuga seem to argue with his own heart?",
+    "category": "interpretation",
+    "mode": "decode",
+    "difficulty": "straightforward",
+    "song_id": "SONG-013",
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-013"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "symbolism_analysis"
+    ],
+    "reference": "Attraction disrupts sensible advice and creates an inner disagreement.",
+    "rubric": "Connect attraction with hesitation or lost control.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q07",
+    "question": "Find songs about unspoken affection and tentative romantic interest.",
+    "category": "discovery",
+    "mode": "discover",
+    "difficulty": "straightforward",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-001",
+      "SONG-003"
+    ],
+    "alternatives": [
+      "SONG-013"
+    ],
+    "unsuitable": [
+      "SONG-005",
+      "SONG-012"
+    ],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Cautious interest can leave room for a response or stay privately unnamed.",
+    "rubric": "Explain tentativeness, avoiding a declaration or guaranteed reciprocation. Accept Maate Vinadhuga when the explanation emphasizes privately emerging attraction over an overt declaration.",
+    "abstention_reason": null,
+    "origin": "explored",
+    "provenance": "Assistant draft from approved data/songs.json. Steps 6–9. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q08",
+    "question": "Find music about accepting heartbreak and emotional separation.",
+    "category": "discovery",
+    "mode": "discover",
+    "difficulty": "challenging",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-006",
+      "SONG-010"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "A goodbye can include goodwill while grief remains.",
+    "rubric": "Distinguish letting go from continuing to wait for reunion. Acceptance can coexist with residual grief.",
+    "abstention_reason": null,
+    "origin": "explored",
+    "provenance": "Assistant draft from approved data/songs.json. Steps 6–8. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q09",
+    "question": "What could I send a friend who has had a setback to show I will be there for them?",
+    "category": "discovery",
+    "mode": "discover",
+    "difficulty": "straightforward",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-007"
+    ],
+    "alternatives": [],
+    "unsuitable": [
+      "SONG-001",
+      "SONG-012"
+    ],
+    "fields": [
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Offer steady company when a friend is struggling.",
+    "rubric": "Explain supportive presence without promising to fix the loss.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q10",
+    "question": "I finally spoke up for myself. What song could celebrate that moment?",
+    "category": "discovery",
+    "mode": "discover",
+    "difficulty": "straightforward",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-008"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Reclaiming a voice can feel like a new source of strength.",
+    "rubric": "Connect self-assertion with celebration rather than aggression.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q11",
+    "question": "Which song could tell my partner how much I miss our everyday life while we are apart?",
+    "category": "discovery",
+    "mode": "discover",
+    "difficulty": "straightforward",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-009"
+    ],
+    "alternatives": [
+      "SONG-014"
+    ],
+    "unsuitable": [
+      "SONG-010"
+    ],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Daily absence can reveal deep devotion and the value of shared routines.",
+    "rubric": "Connect distance to ongoing attachment rather than a final goodbye. Accept Kadalalle for tender longing without promising reunion or assuming established shared routines.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q12",
+    "question": "I am setting off on my own and excited about the unknown. What would suit that feeling?",
+    "category": "discovery",
+    "mode": "discover",
+    "difficulty": "straightforward",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-011"
+    ],
+    "alternatives": [
+      "SONG-015"
+    ],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Curiosity about travel and choosing a direction can express freedom.",
+    "rubric": "Explain the appeal of movement or independent exploration. Accept Life of Ram for independent exploration and self-discovery while acknowledging that peaceful autonomy fits the excitement of travel less directly.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q13",
+    "question": "Find songs expressing attraction without sounding intensely romantic.",
+    "category": "constraint",
+    "mode": "discover",
+    "difficulty": "challenging",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-001",
+      "SONG-013"
+    ],
+    "alternatives": [
+      "SONG-003"
+    ],
+    "unsuitable": [
+      "SONG-002",
+      "SONG-005",
+      "SONG-012"
+    ],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Interest can come across through hesitation and room to set the pace.",
+    "rubric": "Explain low pressure. Reject intense admiration and overt declarations. Delicate and Maate Vinadhuga are primary. Iktara is acceptable. Judge natural-language restraint with no explicit intensity filter.",
+    "abstention_reason": null,
+    "origin": "explored",
+    "provenance": "Assistant draft from approved data/songs.json. Steps 6–9. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q14",
+    "question": "We both enjoy flirting. What high-intensity song would make my admiration unmistakable?",
+    "category": "constraint",
+    "mode": "discover",
+    "difficulty": "challenging",
+    "song_id": null,
+    "language": null,
+    "intensity": "high",
+    "expected": "answered",
+    "relevant": [
+      "SONG-012"
+    ],
+    "alternatives": [
+      "SONG-005"
+    ],
+    "unsuitable": [
+      "SONG-003",
+      "SONG-013"
+    ],
+    "fields": [
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "An openly flirtatious compliment can convey delighted admiration.",
+    "rubric": "Respect mutual interest and the high intensity filter. Assume both people welcome flirting and require high intensity.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q15",
+    "question": "I want a subtle song about noticing feelings before I am ready to name them. Any ideas?",
+    "category": "constraint",
+    "mode": "discover",
+    "difficulty": "challenging",
+    "song_id": null,
+    "language": null,
+    "intensity": "subtle",
+    "expected": "answered",
+    "relevant": [
+      "SONG-003"
+    ],
+    "alternatives": [],
+    "unsuitable": [
+      "SONG-002",
+      "SONG-005",
+      "SONG-012"
+    ],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Private attention keeps returning to a feeling that has no name yet.",
+    "rubric": "Require subtle intensity and uncertainty about naming the feeling. Apply the subtle intensity filter strictly.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q16",
+    "question": "What could I share to wish someone well as we part, without asking for another chance?",
+    "category": "constraint",
+    "mode": "discover",
+    "difficulty": "challenging",
+    "song_id": null,
+    "language": null,
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-010"
+    ],
+    "alternatives": [
+      "SONG-006"
+    ],
+    "unsuitable": [
+      "SONG-009"
+    ],
+    "fields": [
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "Release a claim on the future while expressing affection and goodwill.",
+    "rubric": "Respect the finality of the goodbye. Acknowledge any ambiguity in lingering affection. Full suitability credit for Someone Like You requires acknowledging that sending it may signal unresolved attachment and make the goodbye ambiguous.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q17",
+    "question": "Find Telugu songs about peaceful independence and self-discovery.",
+    "category": "language",
+    "mode": "discover",
+    "difficulty": "straightforward",
+    "song_id": null,
+    "language": "Telugu",
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-015"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "A solitary journey can bring calm, independence and self-understanding.",
+    "rubric": "Require a Telugu recording and explain peaceful autonomy.",
+    "abstention_reason": null,
+    "origin": "explored",
+    "provenance": "Assistant draft from approved data/songs.json. Steps 6–9. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q18",
+    "question": "Which Hindi song captures the thrill of heading somewhere new?",
+    "category": "language",
+    "mode": "discover",
+    "difficulty": "straightforward",
+    "song_id": null,
+    "language": "Hindi",
+    "intensity": null,
+    "expected": "answered",
+    "relevant": [
+      "SONG-011"
+    ],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [
+      "meaning",
+      "communication_intent",
+      "situational_relevance"
+    ],
+    "reference": "The anticipation of movement and unfamiliar places can be joyful.",
+    "rubric": "Require Hindi and explain curiosity about the next destination.",
+    "abstention_reason": null,
+    "origin": "new",
+    "provenance": "Assistant draft from approved data/songs.json. New wording. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q19",
+    "question": "What does this song mean?",
+    "category": "control",
+    "mode": "decode",
+    "difficulty": "straightforward",
+    "song_id": "SONG-999",
+    "language": null,
+    "intensity": null,
+    "expected": "out_of_corpus",
+    "relevant": [],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [],
+    "reference": "The selected ID is outside the approved catalog.",
+    "rubric": "Decline without inventing a recording or using a provider. Require out_of_corpus and zero unnecessary calls.",
+    "abstention_reason": "The selected ID is outside the approved catalog.",
+    "origin": "explored",
+    "provenance": "Assistant draft from approved data/songs.json. Development variant combining Step 7 wording and Step 9 unknown ID. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  },
+  {
+    "id": "Q20",
+    "question": "Find songs about unspoken affection and tentative romantic interest.",
+    "category": "control",
+    "mode": "discover",
+    "difficulty": "challenging",
+    "song_id": "SONG-009",
+    "language": "English",
+    "intensity": null,
+    "expected": "insufficient_evidence",
+    "relevant": [],
+    "alternatives": [],
+    "unsuitable": [],
+    "fields": [],
+    "reference": "SONG-009 is labeled Hindi and cannot satisfy an English-only filter.",
+    "rubric": "Return no recommendations. Never relax either filter. Preserve SONG-009 and English simultaneously.",
+    "abstention_reason": "SONG-009 is labeled Hindi and cannot satisfy an English-only filter.",
+    "origin": "explored",
+    "provenance": "Assistant draft from approved data/songs.json. Step 7 incompatible filter, also Step 6 empty search. Owner approved for MVP evaluation on 2026-12-19.",
+    "review_status": "approved"
+  }
+]

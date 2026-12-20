@@ -1,0 +1,21 @@
+[project]
+name = "melora-ai"
+version = "0.1.0"
+description = "Melora AI — Where melody meets meaning."
+requires-python = ">=3.12.16,<3.13"
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "langchain-text-splitters",
+    "langgraph",
+    "openai",
+    "pinecone",
+    "pydantic",
+    "python-dotenv",
+    "rank-bm25",
+    "streamlit",
+    "tiktoken",
+]
+
+[dependency-groups]
+dev = ["pytest"]

@@ -1,0 +1,144 @@
+/* dark */
+:root {
+  --page:#14101D; --hero:#281C36; --surface:#21182C; --raised:#30213F; --field:#30233E;
+  --accent:#BCA0DF; --gold:#D5B998; --ink:#F6F1EA; --muted:#C5B2D6; --line:#49365C;
+  --on-accent:#241831; --serif:Georgia,"Times New Roman",serif;
+}
+/* light */
+:root:has(.hero.light) {
+  --page:#F8F5EF; --hero:#EFE5E9; --surface:#FFFCF7; --raised:#EFE5E9; --field:#F1E9EF;
+  --accent:#67465F; --gold:#795633; --ink:#2D2030; --muted:#685466; --line:#D9CBD8;
+  --on-accent:#FFFFFF;
+}
+.stApp, [data-testid=stHeader] {background:var(--page); color:var(--ink)}
+[data-testid=stHeader] {height:0; background:transparent}
+.stApp .block-container {max-width:1200px; padding:1.5rem 3rem 2.5rem}
+.stApp :is(p,h1,h2,h3,label,summary,button,[data-testid=stMetricValue],[data-testid=stText]) {color:var(--ink)}
+.stApp [data-testid=stCaptionContainer] p {color:var(--muted); font-size:.86rem; overflow-wrap:anywhere}
+.stApp a {color:var(--accent)}
+.stApp h2,.stApp h3 {font:normal 1.8rem/1.15 var(--serif); padding:0; letter-spacing:-.025em}
+.brand {display:flex;align-items:center;gap:10px;color:var(--accent);font: bold 27px var(--serif)}
+.brand span {color:var(--ink)}
+.brand b {font:600 14px system-ui;color:var(--gold);letter-spacing:.09em}
+.stApp .studio-link {font-size:.91rem;color:var(--muted);text-decoration:none;padding:10px}
+.st-key-mast {padding-bottom:.35rem}
+.st-key-mast .st-key-light {white-space:nowrap}
+.hero {position:relative;overflow:hidden;border-radius:24px;border:1px solid var(--line);
+ background: radial-gradient(ellipse at 80% 70%,color-mix(in srgb,var(--accent) 15%,transparent),transparent 58%),var(--hero)}
+.ribbon {position:absolute;right:-2%;top:0;height:100%;width:51%;mask-image:linear-gradient(90deg,transparent 22%,black 49%)}
+.hero-copy {position:relative;padding:30px 4%; max-width:75%}
+.stApp .hero h1 {font:normal clamp(36px,4.05vw,57px)/1.13 var(--serif);letter-spacing:-.045em;padding:.7rem 0}
+.hero em {color:var(--accent)}
+.stApp .hero p {margin:0;color:var(--muted);font-size:1.02rem;line-height:1.45}
+.eyebrow {font:600 12px/1.45 system-ui;letter-spacing:.105em;text-transform:uppercase;color:var(--gold)}
+/* Native radio semantics, visible captions and focus. */
+.st-key-experience [role=radiogroup] {display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.st-key-experience [role=radiogroup] label {position:relative;display:flex;align-items:center;margin:0;
+ padding:12px 22px;gap:14px;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
+.st-key-experience label:has(input:checked) {background:var(--raised);border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
+.st-key-experience [role=radiogroup] label > div > div:first-child:not([data-testid]) {display:none}
+.st-key-experience [role=radiogroup] label:before {content:"♫";font:30px var(--serif);color:var(--accent)}
+.st-key-experience [role=radiogroup] > :nth-child(2) label:before {content:"✧";font-size:36px}
+.st-key-experience [role=radiogroup] label p {font:600 18px system-ui}
+.st-key-experience [role=radiogroup] label [data-testid=stCaptionContainer] p {font:14px system-ui}
+.st-key-desk, [class*="st-key-reading_"] {background:var(--surface);border:1px solid var(--line)!important;
+ padding:clamp(18px,2.3vw,32px)!important;border-radius:22px!important}
+.st-key-desk [data-testid=stVerticalBlock] {gap:.75rem}
+/* Streamlit 1.68 uses React Aria selects and portalled listboxes. */
+.stApp [data-baseweb=textarea],.stApp textarea,
+[role=listbox], [role=option], [data-testid=stSelectboxVirtualDropdown] {
+ background:var(--field)!important;color:var(--ink)!important; border-color:var(--line)!important}
+.stApp [data-testid=stSelectbox] [role=group] {min-height:44px;border-radius:12px;border-color:var(--line)}
+[role=option] * {color:var(--ink)!important;fill:currentColor}
+.stApp textarea::placeholder {color:var(--muted)!important;opacity:1}
+.stApp textarea {caret-color:var(--accent);line-height:1.55}
+[role=option]:is(:hover,[data-focused=true],[aria-selected=true]),[data-testid=stSelectboxVirtualDropdown] li:hover {background:var(--raised)!important;box-shadow:inset 4px 0 var(--accent)}
+.stApp button[kind=secondary] {background:var(--field);border:1px solid var(--line);border-radius:30px;padding:5px 15px;min-height:36px}
+.stApp button[kind=secondary] p {color:var(--ink);font-size:.87rem}
+.stApp button[kind=secondary]:hover,.st-key-experience label:hover {border-color:var(--accent)}
+.stApp button[kind=primary] {background:var(--accent);color:var(--on-accent);border:none;
+ padding:10px 24px;min-height:48px;border-radius:14px}
+.stApp button[kind=primary] :is(p,span) {color:var(--on-accent);font-weight:600}
+.stApp button[kind=primary]:hover {filter:brightness(1.08)}
+.st-key-actions {margin-top:.25rem;border-top:1px solid var(--line);padding-top:14px}
+.stApp details {background:var(--surface);border:1px solid var(--line);border-radius:15px}
+.stApp details summary {background:var(--surface)!important;color:var(--ink)!important}
+.stApp details summary:is(:hover,:focus,[aria-expanded=true]) {background:var(--raised)!important}
+.stApp :is([data-testid=stAlertContainer],[data-testid=stMetric]) {background:var(--raised);color:var(--ink);border-left:3px solid var(--gold);padding:14px;border-radius:10px}
+.stApp [data-testid=stText] {white-space:pre-wrap;overflow-wrap:anywhere;font:1rem/1.65 system-ui}
+.stApp [data-testid=stSlider] [role=slider] {background:var(--accent)}
+.stApp [data-testid=stSlider] [data-testid=stSliderThumbValue] {color:var(--accent)}
+.stApp :is(button,summary,a):focus-visible,.st-key-experience label:has(input:focus-visible),
+.stApp [data-testid=stSelectbox] [role=group]:focus-within,.stApp [data-baseweb=textarea]:focus-within {
+ outline:3px solid var(--accent)!important;outline-offset:3px}
+#research {scroll-margin:1rem}
+.claim {max-width:72ch;padding-top:.9rem;border-top:1px solid var(--line)}
+.stApp .claim p {font:1rem/1.65 system-ui;white-space:pre-wrap;margin:.45rem 0 0}
+.stApp .lead p {font:1.45rem/1.45 var(--serif)}
+.stApp .record {font-size:2.2rem}
+.signature {text-align:center;font:italic 1rem var(--serif);color:var(--muted);padding:20px}
+@media(max-width:800px) {
+ .stApp .block-container {padding:1rem}
+ .hero-copy {max-width:79%;padding:24px}
+ .ribbon {right:-8%;width:50%}
+ .st-key-mast .studio-link {font-size:.8rem;padding:4px}
+}
+@media(max-width:600px) {
+ .stApp .block-container {padding:12px}
+ .brand {font-size:21px;gap:4px}
+ .brand svg {width:32px}
+ .st-key-mast .studio-link {display:none}
+ .hero-copy {padding:20px;max-width:100%}
+ .hero .eyebrow {font-size:10px;max-width:80%}
+ .stApp .hero h1 {font-size:34px;max-width:75%}
+ .stApp .hero p {font-size:.93rem}
+ .ribbon {height:112px;right:-4%;top:28px;width:46%;opacity:.85;object-fit:cover;object-position:88% center}
+ .st-key-experience [role=radiogroup] {gap:6px}
+ .st-key-experience [role=radiogroup] label {gap:4px;padding:10px 6px}
+ .st-key-experience [role=radiogroup] label:before {font-size:20px!important}
+ .st-key-experience [role=radiogroup] label p {font-size:15px}
+ .st-key-experience [role=radiogroup] label [data-testid=stCaptionContainer] p {font-size:12px}
+ .st-key-actions [data-testid=stButton],.st-key-actions button {width:100%}
+ .stApp button[kind=secondary] {min-height:42px}
+}
+.hero h1,.record {margin:0!important}
+.brand .mark {width:44px;height:40px}
+.st-key-experience [role=radiogroup] > :nth-child(2) label:before {content:"✧"}
+.st-key-experience [role=radiogroup] > div {position:relative}
+.st-key-experience [role=radiogroup] label {padding-block:10px 26px}
+.st-key-experience [role=radiogroup] label+div {position:absolute;bottom:4px;left:47px;pointer-events:none}
+.stApp [data-testid=stSelectbox] [role=combobox],
+.stApp [data-testid=stSelectbox] :is(input,button),
+.stApp [data-testid=stSelectbox] div:has(>input) {background:var(--field)!important;color:var(--ink)!important}
+.stApp [data-testid=stSelectbox] input::placeholder {color:var(--muted)!important}
+.stApp [data-testid=stSelectbox] svg {color:var(--ink)!important}
+.stApp [data-testid=stCaptionContainer] {color:var(--muted)!important;opacity:1}
+@media(max-width:600px) {
+ .brand .mark {width:32px}
+ .hero-copy {padding-block:18px}
+ .st-key-experience [role=radiogroup] label+div {left:4px;bottom:5px}
+}
+
+.stApp [data-testid=stTextArea] div:has(>textarea) {background:var(--field);border-color:var(--line)}
+.stApp textarea:focus-visible,.stApp .st-key-light:focus-within {outline:2px solid var(--accent);outline-offset:2px}
+.stApp textarea {border-radius:9px}
+.stApp [data-testid=stSlider] [role=slider]:focus-visible {outline:2px solid var(--gold)}
+.stApp [data-testid=stSpinner] {color:var(--ink)}
+.stApp [data-testid=stCaptionContainer] p {opacity:1}
+.st-key-experience label+div p {color:var(--muted)!important}
+.st-key-experience label:has(input:checked):after {content:"✓";margin-left:auto;color:var(--accent)}
+.st-key-experience [role=radiogroup] > div {min-width:0}
+.stApp .claim {overflow-wrap:anywhere}
+@media(max-width:600px) {
+ .st-key-experience label:has(input:checked):after {margin-left:4px}
+ .st-key-experience [role=radiogroup] label+div p {font-size:12px}
+}
+
+/* Keep the provider's playback controls intact in both palettes. */
+[class*="st-key-listen_"] {border-top:1px solid var(--line);padding-top:.65rem}
+[class*="st-key-listen_"] iframe {border:0;border-radius:12px;background:var(--raised);color-scheme:dark}
+.stApp [class*="st-key-listen_"] a[data-testid="stBaseLinkButton-secondary"] {
+  background:transparent;border-color:transparent;color:var(--accent);border-radius:30px}
+.stApp [class*="st-key-listen_"] a p {color:var(--accent);font-size:.87rem}
+.stApp [class*="st-key-listen_"] a:hover {text-decoration:underline}
+:root:has(.hero.light) [class*="st-key-listen_"] iframe {color-scheme:light}
